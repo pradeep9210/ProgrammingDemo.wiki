@@ -1,23 +1,14 @@
-Eclipse packages to be downloaded
+Spring Boot:- 
+* It uses completely new development model to make Java Development very easy by avoiding some tedious development steps and boilerplate code and configuration which we use in Spring.
 
-Spring IDE
-Spring Tool Suite
-SpringSource Tool Suite
-Advantages of using Spring Boot
+Advantage:-
+1. Reduce boilerplate code,configuration to improve Development, Unit Test and Integration Test Process.
+2. Reduces lots of development time and increases productivity.
+3. Provides Embedded HTTP servers like Tomcat, Jetty
+4. Provides CLI (Command Line Interface) tool to develop and test Spring Boot
+5. Provides lots of plugins to work with embedded and in-memory Databases very easily.
+6. Very easy to integrate Spring Boot Application with its Spring Ecosystem like Spring JDBC, Spring ORM, Spring Data, Spring Security etc.
 
-Inbuilt webserver
-No XML
-All batteries loaded
-Focus on business logic rather than dependencies.
-Components
 
-src/main/java
 
-Application.java - Starting Spring application from here, starts web server
-src/main/resources
 
-static - it will contains all static resources like static html, images, css & js. - index.html will be by default homepage
-templates - this will contain all temples - thymeleaf,
-src/test/java
-
-This will test cases for all classes & controllers
